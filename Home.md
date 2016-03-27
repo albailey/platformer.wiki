@@ -4,4 +4,17 @@ Current:
   Basic joypad input (left, right, up down)
 
 Next:   
-  Acceleration (Input needs to support speeding up when moving, and slowing down when joypad released)
+  Acceleration and Friction 
+
+
+
+### Friction
+  Friction applies to the movement of the player when the joypad is released.
+  Friction can also affect the ability to start moving from a standstill.
+  Different surfaces can have different friction. For example: "ground" would have more friction than "ice".
+  Different states (like jumping) can have different friction (ie: air).
+    
+ 
+
+
+
